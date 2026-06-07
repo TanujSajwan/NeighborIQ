@@ -1,0 +1,10 @@
+# Ignore the entire data directory containing the Kaggle CSVs
+data/
+
+# Ignore any loose CSV or Excel files in the project
+*.csv
+*.xlsx
+
+# Ignore local checkpoints or environment files
+.ipynb_checkpoints/
+.env
