@@ -1,0 +1,244 @@
+=========================================================
+  DATA PROFILE REPORT: data/usa_real_estate_dataset.csv         
+=========================================================
+Dataset Size: 605.34 MB
+Number of Rows: 2226382
+Number of Columns: 12
+                 count          mean           std   min               max
+brokered_by  2,221,849     52,939.89     30,642.75  0.00        110,142.00
+price        2,224,841    524,195.52  2,138,893.22  0.00  2,147,483,600.00
+bed          1,745,065          3.28          1.57  1.00            473.00
+bath         1,714,611          2.50          1.65  1.00            830.00
+acre_lot     1,900,793         15.22        762.82  0.00        100,000.00
+street       2,215,516  1,012,324.92    583,763.48  0.00      2,001,357.00
+zip_code     2,226,083     52,186.68     28,954.08  0.00         99,999.00
+house_size   1,657,898      2,714.47    808,163.52  4.00  1,040,400,400.00
+
+Attribute name: status
+Number of distinct values: 3
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: city
+Number of distinct values: 20098
+Number of missing values: 1407
+Percentage of missing values: 0.06%
+
+Attribute name: state
+Number of distinct values: 55
+Number of missing values: 8
+Percentage of missing values: 0.00%
+
+Attribute name: prev_sold_date
+Number of distinct values: 14954
+Number of missing values: 734297
+Percentage of missing values: 32.98%
+=========================================================
+  DATA PROFILE REPORT: data/us_crime_dataset.csv         
+=========================================================
+Dataset Size: 648.99 MB
+Number of Rows: 638454
+Number of Columns: 24
+                     count        mean         std       min         max
+Record ID          638,454  319,227.50  184,305.94      1.00  638,454.00
+Year               638,454    1,995.80        9.93  1,980.00    2,014.00
+Incident           638,454       22.97       92.15      0.00      999.00
+Victim Age         638,454       35.03       41.63      0.00      998.00
+Victim Count       638,454        0.12        0.54      0.00       10.00
+Perpetrator Count  638,454        0.19        0.59      0.00       10.00
+
+Attribute name: Agency Code
+Number of distinct values: 12003
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Agency Name
+Number of distinct values: 9216
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Agency Type
+Number of distinct values: 7
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: City
+Number of distinct values: 1782
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: State
+Number of distinct values: 51
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Month
+Number of distinct values: 12
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Crime Type
+Number of distinct values: 2
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Crime Solved
+Number of distinct values: 2
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Victim Sex
+Number of distinct values: 3
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Victim Race
+Number of distinct values: 5
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Victim Ethnicity
+Number of distinct values: 3
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Perpetrator Sex
+Number of distinct values: 3
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Perpetrator Age
+Number of distinct values: 101
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Perpetrator Race
+Number of distinct values: 5
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Perpetrator Ethnicity
+Number of distinct values: 3
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Relationship
+Number of distinct values: 28
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Weapon
+Number of distinct values: 16
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: Record Source
+Number of distinct values: 2
+Number of missing values: 0
+Percentage of missing values: 0.00%
+=========================================================
+  DATA PROFILE REPORT: data/2015_2017_us_census_county_dataset.csv         
+=========================================================
+Dataset Size: 2.49 MB
+Number of Rows: 6440
+Number of Columns: 38
+                 count        mean         std        min            max
+Year             6,440    2,016.00        1.00   2,015.00       2,017.00
+CensusId         6,440   31,393.61   16,290.81   1,001.00      72,153.00
+TotalPop         6,440  100,088.74  321,888.72      74.00  10,105,722.00
+Men              6,440   49,242.37  157,994.85      39.00   4,979,641.00
+Women            6,440   50,846.36  163,931.76      35.00   5,126,081.00
+Hispanic         6,440       11.15       19.29       0.00         100.00
+White            6,440       75.17       22.99       0.00         100.00
+Black            6,440        8.67       14.31       0.00          86.90
+Native           6,440        1.75        7.34       0.00          92.10
+Asian            6,440        1.26        2.67       0.00          41.80
+Pacific          6,440        0.08        0.72       0.00          35.30
+Citizen          6,440   70,622.30  207,998.87      59.00   6,218,279.00
+Income           6,439   47,562.64   13,478.33  10,499.00     129,588.00
+IncomeErr        6,439    2,994.53    2,180.66     262.00      41,001.00
+IncomePerCap     6,440   24,819.40    6,493.85   5,878.00      69,529.00
+IncomePerCapErr  6,440    1,438.48    1,107.11     113.00      16,145.00
+Poverty          6,440       17.14        8.32       1.40          65.20
+ChildPoverty     6,438       23.61       11.81       0.00          83.60
+Professional     6,440       31.24        6.45      11.40          74.00
+Service          6,440       18.28        3.69       0.00          46.40
+Office           6,440       22.05        3.19       4.10          37.20
+Construction     6,440       12.65        4.18       0.00          40.30
+Production       6,440       15.78        5.77       0.00          55.60
+Drive            6,440       79.41        7.66       4.60          97.20
+Carpool          6,440       10.07        2.94       0.00          29.90
+Transit          6,440        0.96        3.07       0.00          61.80
+Walk             6,440        3.28        3.82       0.00          71.20
+OtherTransp      6,440        1.61        1.67       0.00          43.20
+WorkAtHome       6,440        4.68        3.13       0.00          37.20
+MeanCommute      6,440       23.38        5.64       4.90          45.10
+Employed         6,440   46,343.23  152,778.30      39.00   4,805,817.00
+PrivateWork      6,440       74.54        7.76      25.00          88.80
+PublicWork       6,440       17.32        6.45       4.40          66.20
+SelfEmployed     6,440        7.85        3.89       0.00          38.00
+FamilyWork       6,440        0.28        0.45       0.00           9.80
+Unemployment     6,440        7.38        4.00       0.00          40.90
+
+Attribute name: State
+Number of distinct values: 52
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: County
+Number of distinct values: 3812
+Number of missing values: 0
+Percentage of missing values: 0.00%
+=========================================================
+  DATA PROFILE REPORT: data/2015_2017_us_census_tract_dataset.csv         
+=========================================================
+Dataset Size: 57.23 MB
+Number of Rows: 148002
+Number of Columns: 38
+                   count               mean                std               min                max
+Year             148,002           2,016.00               1.00          2,015.00           2,017.00
+CensusTract      148,002  28,391,128,262.00  16,475,872,243.70  1,001,020,100.00  72,153,750,602.00
+TotalPop         148,002           4,355.15           2,179.88              0.00          65,528.00
+Men              148,002           2,142.68           1,096.81              0.00          32,266.00
+Women            148,002           2,212.47           1,121.36              0.00          33,262.00
+Hispanic         146,616              17.06              23.01              0.00             100.00
+White            146,616              61.67              30.66              0.00             100.00
+Black            146,616              13.28              21.68              0.00             100.00
+Native           146,616               0.73               4.52              0.00             100.00
+Asian            146,616               4.67               8.90              0.00             100.00
+Pacific          146,616               0.15               1.03              0.00              84.70
+Citizen          148,002           3,072.98           1,509.53              0.00          39,389.00
+Income           145,786          59,155.99          29,666.90          2,611.00         249,750.00
+IncomeErr        145,786           9,415.95           6,045.16            390.00         153,365.00
+IncomePerCap     146,517          29,571.48          15,633.65             32.00         254,204.00
+IncomePerCapErr  146,517           4,106.54           3,090.49             20.00         134,380.00
+Poverty          146,325              16.54              12.95              0.00             100.00
+ChildPoverty     145,774              21.82              18.93              0.00             100.00
+Professional     146,384              35.18              15.08              0.00             100.00
+Service          146,384              18.99               8.21              0.00             100.00
+Office           146,384              23.69               5.89              0.00             100.00
+Construction     146,384               9.27               6.03              0.00             100.00
+Production       146,384              12.88               7.69              0.00             100.00
+Drive            146,404              75.62              15.33              0.00             100.00
+Carpool          146,404               9.47               5.30              0.00             100.00
+Transit          146,404               5.43              11.71              0.00             100.00
+Walk             146,404               3.08               5.84              0.00             100.00
+OtherTransp      146,404               1.89               2.57              0.00             100.00
+WorkAtHome       146,404               4.51               3.96              0.00             100.00
+MeanCommute      146,107              25.86               7.05              1.00              80.00
+Employed         148,002           2,016.53           1,107.11              0.00          28,945.00
+PrivateWork      146,384              79.23               8.24              0.00             100.00
+PublicWork       146,384              14.39               7.44              0.00             100.00
+SelfEmployed     146,384               6.20               3.99              0.00             100.00
+FamilyWork       146,384               0.17               0.46              0.00              26.50
+Unemployment     146,390               8.14               5.67              0.00             100.00
+
+Attribute name: State
+Number of distinct values: 52
+Number of missing values: 0
+Percentage of missing values: 0.00%
+
+Attribute name: County
+Number of distinct values: 3812
+Number of missing values: 0
+Percentage of missing values: 0.00%
