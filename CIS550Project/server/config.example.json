@@ -1,0 +1,9 @@
+{
+  "rds_host": "YOUR_RDS_HOST",
+  "rds_port": "5432",
+  "rds_user": "YOUR_DB_USER",
+  "rds_password": "YOUR_DB_PASSWORD",
+  "rds_db": "YOUR_DB_NAME",
+  "server_host": "localhost",
+  "server_port": "8080"
+}
